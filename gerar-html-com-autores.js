@@ -21,8 +21,8 @@ const livrosMin = data.livros.map(l => ({
   pr: l.premio || null
 }));
 
-// Inclui todas as editoras do metadata (mesmo que sem livros)
-const metaEditoras = data.metadata.editoras || [];
+// Extrai todas as editoras únicas dos livros (dinâmico)
+const metaEditoras = [...new Set(data.livros.map(l => l.editora))].sort();
 
 let html = fs.readFileSync('/tmp/template-com-autores.html', 'utf8');
 html = html.replace('[DATA_PLACEHOLDER]', JSON.stringify(livrosMin));
