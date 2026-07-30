@@ -1,0 +1,26 @@
+{
+  "name": "catalogo-literario-2024-2026",
+  "version": "1.0.0",
+  "description": "Catálogo de 731 livros com busca inteligente usando Claude API",
+  "main": "server-genai.js",
+  "scripts": {
+    "start": "node server-genai.js",
+    "dev": "node server-genai.js"
+  },
+  "keywords": [
+    "livros",
+    "catálogo",
+    "literatura",
+    "busca",
+    "claude",
+    "ia"
+  ],
+  "author": "Thomas Humpert",
+  "license": "MIT",
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

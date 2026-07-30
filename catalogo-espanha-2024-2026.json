@@ -1,0 +1,715 @@
+{
+  "metadata": {
+    "gerado": "2026-07-29T13:53:21.130Z",
+    "editoras": [
+      "Editorial Minúscula",
+      "Tusquets",
+      "Anagrama",
+      "Libros del Asteroide",
+      "Impedimenta",
+      "Ediciones Alpha Decay",
+      "Gatopardo Ediciones",
+      "Las Afueras"
+    ],
+    "anoMin": 2024,
+    "anoMax": 2026,
+    "totalTitulos": 28,
+    "chamadaApiGastas": 22
+  },
+  "livros": [
+    {
+      "titulo": "Cepillar al gato",
+      "autores": [
+        "Campbell, Jane"
+      ],
+      "editora": "Impedimenta",
+      "anoPublicacao": 2026,
+      "isbn13": "9791387641658",
+      "isbn10": null,
+      "idioma": "es",
+      "paginas": 184,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/15715403486242.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction",
+        "Humor & Entertainment",
+        "Humor",
+        "Cats, Dogs & Animals"
+      ],
+      "fonte": "api",
+      "pais": {
+        "codigo": "979-X",
+        "pais": "?"
+      }
+    },
+    {
+      "titulo": "El experimento prohibido",
+      "autores": [
+        "Shattuck, Roger"
+      ],
+      "editora": "Gatopardo Ediciones",
+      "anoPublicacao": 2026,
+      "isbn13": "9791399140651",
+      "isbn10": null,
+      "idioma": "es",
+      "paginas": 288,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/18362173486246.jpg",
+      "preco": null,
+      "assuntos": [
+        "History",
+        "Education & Teaching",
+        "Schools & Teaching",
+        "Education Theory"
+      ],
+      "fonte": "api",
+      "pais": {
+        "codigo": "979-X",
+        "pais": "?"
+      }
+    },
+    {
+      "titulo": "Nuestros silencios: Por qué callamos",
+      "autores": [
+        "Joseph, Laurence"
+      ],
+      "editora": "Gatopardo Ediciones",
+      "anoPublicacao": 2026,
+      "isbn13": "9791399108880",
+      "isbn10": null,
+      "idioma": "es",
+      "paginas": null,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/18044463486246.jpg",
+      "preco": 31.84,
+      "assuntos": [
+        "Politics & Social Sciences",
+        "Philosophy",
+        "Sociology",
+        "Death"
+      ],
+      "fonte": "api",
+      "pais": {
+        "codigo": "979-X",
+        "pais": "?"
+      }
+    },
+    {
+      "titulo": "Salvajinas",
+      "autores": [
+        "Filteau-Chiba, Gabrielle"
+      ],
+      "editora": "Editorial Minuscula, S.L.U.",
+      "anoPublicacao": 2025,
+      "isbn13": "9791399004007",
+      "isbn10": null,
+      "idioma": "es",
+      "paginas": 320,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/16995733486246.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "codigo": "979-X",
+        "pais": "?"
+      }
+    },
+    {
+      "titulo": "El devorador de papel",
+      "autores": [
+        "Franzosini, Edgardo"
+      ],
+      "editora": "Editorial Minuscula, S.L.U.",
+      "anoPublicacao": 2025,
+      "isbn13": "9791399004045",
+      "isbn10": null,
+      "idioma": "es",
+      "paginas": 120,
+      "encadernacao": "paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/16996113486246.jpg",
+      "preco": 30.48,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "codigo": "979-X",
+        "pais": "?"
+      }
+    },
+    {
+      "titulo": "Salto mortal",
+      "autores": [
+        "Harris, MacDonald"
+      ],
+      "editora": "Gatopardo Ediciones",
+      "anoPublicacao": 2025,
+      "isbn13": "9791399031096",
+      "isbn10": null,
+      "idioma": "es",
+      "paginas": 348,
+      "encadernacao": "paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/17266623486246.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "codigo": "979-X",
+        "pais": "?"
+      }
+    },
+    {
+      "titulo": "Prontos, listos, ya",
+      "autores": [
+        "Inés Bortagaray"
+      ],
+      "editora": "Las afueras",
+      "anoPublicacao": 2025,
+      "isbn13": "9791399014778",
+      "isbn10": null,
+      "idioma": "ca",
+      "paginas": 88,
+      "encadernacao": null,
+      "sinopse": "<p>Vacaciones. Una familia viaja en automóvil a la playa. El trayecto es largo, el tiempo caluroso y el espacio que deben compartir los cuatro hermanos en la parte de atrás del coche, limitado.</p> <p>La hija mediana será la encargada de narrar este peculiar trayecto mientras ante nuestros ojos se va desplegando ese territorio vasto y lleno de posibilidades que es la infancia a través de una serie de imágenes y emociones que podemos reconocer como propias.</p> <p> Prontos, listos, ya es una novela breve y luminosa de una fascinante intensidad. Un libro mítico que tiene la extraña capacidad de convertir al lector en un pasajero más de este viaje veraniego, haciéndolo partícipe de una experiencia que puede ser encarnada y apropiada. ¿Y acaso no es ese el fin último de la literatura?</p>",
+      "capa": "https://images.isbndb.com/covers/17103443486246.jpg",
+      "preco": null,
+      "assuntos": [
+        "Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "codigo": "979-X",
+        "pais": "?"
+      }
+    },
+    {
+      "titulo": "Piñen",
+      "autores": [
+        "Daniela Catrileo"
+      ],
+      "editora": "Las afueras",
+      "anoPublicacao": 2025,
+      "isbn13": "9791399079937",
+      "isbn10": null,
+      "idioma": "es",
+      "paginas": 155,
+      "encadernacao": "Paperback",
+      "sinopse": "La palabra \"piñen\" proviene del mapudungun, la lengua del pueblo mapuche, y se refiere al polvo o la mugre aferrada al cuerpo. Una palabra que se ha venido utilizando de forma peyorativa en Chile para referirse a personas racializadas o de extracción social baja. Daniela Catrileo hace suya esa palabra y la reivindica, como parte de la memoria oral de un pueblo oprimido, de un testimonio común, resignificándola. En estos relatos, la autora nos habla sobre lo que significa ser mujer y crecer en en el extrarradio de las ciudades chilenas. Cuatro cuentos en los que la poesía y la violencia, el cuerpo y lo simbólico, lo personal y lo colectivo, se entrelazan en un gesto de existencia y resistencia.",
+      "capa": "https://images.isbndb.com/covers/17755033486246.jpg",
+      "preco": 28.22,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "codigo": "979-X",
+        "pais": "?"
+      }
+    },
+    {
+      "titulo": "Indócil con faja",
+      "autores": [
+        "Laura Ortiz Gómez"
+      ],
+      "editora": "Tusquets",
+      "anoPublicacao": 2025,
+      "isbn13": "9789876708593",
+      "isbn10": "9876708597",
+      "idioma": "es",
+      "paginas": 232,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/16539773485704.jpg",
+      "preco": null,
+      "assuntos": [],
+      "fonte": "api",
+      "pais": {
+        "pais": "Argentina",
+        "codigo": "AR"
+      }
+    },
+    {
+      "titulo": "Kavanagh",
+      "autores": [
+        "Esther Cross"
+      ],
+      "editora": "Editorial Minúscula",
+      "anoPublicacao": 2025,
+      "isbn13": "9788412831481",
+      "isbn10": "8412831489",
+      "idioma": "es",
+      "paginas": 169,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/10465243485183.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Literatura, Lengua Y Lugar",
+      "autores": [
+        "Jaume Subirana"
+      ],
+      "editora": "Anagrama",
+      "anoPublicacao": 2025,
+      "isbn13": "9788433946577",
+      "isbn10": "8433946579",
+      "idioma": "es",
+      "paginas": 120,
+      "encadernacao": "Paperback",
+      "sinopse": "The conception and study of literature often refer to a closed and stable system, but we no longer find ourselves in this scenario. Today, the traditional study of literature fails to explain how and why it remains a significant social and cultural activity. Literature, Language, and Place, applying the principles of thermodynamics, asks what happens today at the confluence of these three elements in a fast-paced and changing world.",
+      "capa": "https://images.isbndb.com/covers/25015673485190.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Essays & Correspondence",
+        "History & Criticism",
+        "Movements & Periods",
+        "Science & Math",
+        "Environment",
+        "Environmentalism"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "La medida de nuestros días",
+      "autores": [
+        "Charlotte Delbo"
+      ],
+      "editora": "Libros del Asteroide",
+      "anoPublicacao": 2025,
+      "isbn13": "9788410178434",
+      "isbn10": "8410178435",
+      "idioma": "es",
+      "paginas": 161,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/12020563485182.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Cada Noche a Las Nueve",
+      "autores": [
+        "Julian Gloag"
+      ],
+      "editora": "Impedimenta",
+      "anoPublicacao": 2025,
+      "isbn13": "9788419581747",
+      "isbn10": "8419581747",
+      "idioma": "es",
+      "paginas": 384,
+      "encadernacao": "Paperback",
+      "sinopse": "En el número 38 de Ipswich Terrace, un reloj de bolsillo cae marcando las 5:58, hora exacta de la muerte de Madre, momento en que los siete hermanos Hook se convierten en huérfanos. Sin más familia a la que acudir, sin amigos, los niños Hook deciden enterrar el cuerpo de su madre en el jardín y llevar una vida en apariencia normal: van a clase, hacen la compra, cobran los cheques del banco y, por supuesto, rezan a Madre cada noche a las nueve. Pero esta rutina se ve alterada con la llegada a sus vidas de un extraño que dice ser su padre. ¿Es de verdad este hombre el padre de los siete huérfanos? Y, de ser así?, ¿qué otros secretos les ocultaría Madre? Cada noche a las nueve es una joya de la literatura de suspense que da una vuelta de tuerca al clásico gótico familiar, combinándolo con un hálito de drama visceral que emocionó a toda una generación de lectores. Una obra fundamental de la literatura gótica contemporánea, que orbita entre el fervor religioso y la idolatría asesina de El señor de las moscas y el thriller asfixiante de La semilla del diablo.",
+      "capa": "https://images.isbndb.com/covers/21796323485185.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction",
+        "Horror"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "La zorra",
+      "autores": [
+        "Bora Chung"
+      ],
+      "editora": "Ediciones Alpha Decay",
+      "anoPublicacao": 2025,
+      "isbn13": "9788412891379",
+      "isbn10": "8412891376",
+      "idioma": "es",
+      "paginas": 160,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/11064223485183.jpg",
+      "preco": null,
+      "assuntos": [],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Muerde a tus amigos",
+      "autores": [
+        "Eberstadt, Fernanda"
+      ],
+      "editora": "Gatopardo Ediciones",
+      "anoPublicacao": 2025,
+      "isbn13": "9788412967616",
+      "isbn10": "8412967615",
+      "idioma": "es",
+      "paginas": 311,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/11826593485183.jpg",
+      "preco": null,
+      "assuntos": [
+        "Religion & Spirituality",
+        "Politics & Social Sciences",
+        "Philosophy",
+        "Sociology",
+        "Reference"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Historias fantásticas de islas verdaderas",
+      "autores": [
+        "Ernesto Franco"
+      ],
+      "editora": "Gatopardo Ediciones",
+      "anoPublicacao": 2025,
+      "isbn13": "9788412967678",
+      "isbn10": "8412967674",
+      "idioma": "es",
+      "paginas": 171,
+      "encadernacao": "paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/11827213485183.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction",
+        "World Literature"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Mambo",
+      "autores": [
+        "Alejandra Moffat"
+      ],
+      "editora": "Las Afueras",
+      "anoPublicacao": 2025,
+      "isbn13": "9788412945942",
+      "isbn10": "8412945948",
+      "idioma": "es",
+      "paginas": 192,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/11609853485183.jpg",
+      "preco": null,
+      "assuntos": [],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Nostra Senyora del Nil",
+      "autores": [
+        "Scholastique Mukasonga"
+      ],
+      "editora": "Editorial Minúscula",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412662078",
+      "isbn10": "8412662075",
+      "idioma": "ca",
+      "paginas": 252,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/8771213485183.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Cuentos El gran cambiazo; Historias extraordinarias; Relatos de lo inesperado; Dos fábulas",
+      "autores": [
+        "Roald Dahl"
+      ],
+      "editora": "Anagrama",
+      "anoPublicacao": 2024,
+      "isbn13": "9788433924216",
+      "isbn10": "8433924214",
+      "idioma": "es",
+      "paginas": 642,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/24792063485190.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction",
+        "Short Stories & Anthologies",
+        "Anthologies"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Un hambre insaciable",
+      "autores": [
+        "Chelsea G. Summers"
+      ],
+      "editora": "Ediciones Alpha Decay",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412645798",
+      "isbn10": "8412645790",
+      "idioma": "es",
+      "paginas": 312,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/8608413485183.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "NO HEMOS VENIDO A DIVERTIRNOS",
+      "autores": [
+        "Nina Lykke"
+      ],
+      "editora": "Gatopardo Ediciones",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412796797",
+      "isbn10": "8412796799",
+      "idioma": "es",
+      "paginas": 256,
+      "encadernacao": "Paperback",
+      "sinopse": "Knut es un escritor cincuentón al que todos recuerdan por el best seller que publicó hace ya veinte años. Pertenece a la élite cultural noruega, pero con los años se ha convertido en un divorciado gruñón que ve tutoriales absurdos en YouTube y que en ocasiones trabaja en una residencia de ancianos para sacarse un dinero. En su anterior novela quiso contrarrestar las críticas que le acusan de ser un portavoz de la clase media blanca, pero a su editor le pareció un caso flagrante de apropiación cultural y se negó a publicarla. Ahora, por fin, se le presenta la oportunidad de volver a la palestra. Ha sido invitado a un prestigioso festival literario. Pero no será fácil: le toca compartir mesa redonda con el nuevo marido de su exmujer y con una joven escritora que, en su última autoficción, retrata a Knut como un acosador. Además, ¿qué pinta alguien como él entre escritores vegetarianos, ponentes trans, poetas kenianos y feministas con hiyab? El escenario es idóneo para que Knut estalle y libere su rabia acumulada...Con el sentido del humor y la desinhibición que la caracterizan, Nina Lykke satiriza la doble moral de un establishment cultural en el que cualquier rebeldía está permitida a condición de que se respeten las normas. Porque, a fin de cuentas, no hemos venido a divertirnos.",
+      "capa": "https://images.isbndb.com/covers/10118403485183.jpg",
+      "preco": null,
+      "assuntos": [
+        "Literature & Fiction",
+        "Genre Fiction"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Pasiones públicas, emociones privadas Escritos periodísticos",
+      "autores": [
+        "Charles Dickens"
+      ],
+      "editora": "Gatopardo ediciones",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412740387",
+      "isbn10": "8412740386",
+      "idioma": "en",
+      "paginas": 420,
+      "encadernacao": null,
+      "sinopse": "<p> <b>Una edición sin precedentes de los textos periodísticos del gran novelista inglés, con varios inéditos en español.</b> </p> <p>Charles Dickens fue periodista antes que novelista, y su éxito como escritor de ficción nunca lo apartó de una labor que adoraba. Desde que, siendo adolescente, se iniciara como reportero parlamentario, publicó más de cuatrocientos artículos en prensa, fundó y editó dos semanarios y cultivó los géneros más diversos: la sátira y la farsa, el melodrama y la estampa costumbrista, la opinión y el ensayo breve.</p> <p>Con varios artículos inéditos en castellano, esta cuidada selección, traducida y comentada por Dolores Payás, pretende acercar al lector contemporáneo el colosal legado periodístico de Dickens, poco conocido en el ámbito hispanohablante. En estas páginas conviven, en perfecta armonía, el poeta y el humorista, el escritor insomne y el cronista belicoso, el paseante empedernido y el amante de los cementerios solitarios. Lejos de ser una mera crónica de la Inglaterra victoriana, estos textos nos hablan de cuestiones, públicas y privadas, que resuenan con un inquietante eco de actualidad: puritanismo trasnochado, charlatanería política y populismo, leyes chapuceras, intromisión del Estado en la vida privada, pobreza y exclusión social; temor a la soledad, a la enfermedad y a la muerte.</p> <p>El resultado es un conjunto fascinante y vivaz, lírico y reflexivo, lleno de emoción y de una comicidad descacharrante. Dickens en estado puro. Una lectura imprescindible.</p> <p> <b>La crítica ha dicho... </b> </p> <p>«Si ello fuera posible, yo propondría dedicar los cincuenta minutos de cada una de mis clases a una meditación absorta y silenciosa, consagrada a la pura admiración de Dickens.» <b> Vladimir Nabokov </b> </p> <p>«Como si se anticipara a la cultura actual, aunque criticara la cultura de aquel momento, Dickens no dejaba de sospechar que la búsqueda de la corrección política sólo podía ofrecer obras forzadas, carentes de chispas y autenticidad.» <b> Diego Gándara, La Razón </b> </p>",
+      "capa": "https://images.isbndb.com/covers/9554303485183.jpg",
+      "preco": 11.99,
+      "assuntos": [
+        "Literary Collections",
+        "Essays"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Las esferas invisibles",
+      "autores": [
+        "Diego Muzzio"
+      ],
+      "editora": "Las Afueras",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412945935",
+      "isbn10": "841294593X",
+      "idioma": "es",
+      "paginas": 214,
+      "encadernacao": "paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/11609783485183.jpg",
+      "preco": null,
+      "assuntos": [],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Las incursoras mujeres, libros, infancia",
+      "autores": [
+        "Ana Garralón"
+      ],
+      "editora": "Las Afueras",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412757002",
+      "isbn10": "8412757009",
+      "idioma": "es",
+      "paginas": 252,
+      "encadernacao": "Paperback",
+      "sinopse": "Las incursoras. Mujeres, libros, infancia es un recorrido personal por la vida y obra de algunas de las pioneras de la literatura infantil y juvenil, escrita por una de las mayores y más entretenidas especialistas en la materia. En las páginas de este libro descubriremos escritoras, narradoras orales, ilustradoras, fotógrafas y editoras que, como dice la propia autora, abrieron nuevos derroteros, seguras, no siempre admiradas ni mucho menos queridas. Mujeres que eligieron el camino no pisado, que buscaron elevar el nivel, que fueron casi hirientes con el conformismo del momento. Ana Garralón ha cartografiado un amplio y muchas veces desconocido territorio, invitándonos a adentrarnos en el y descubrir sus tesoros ocultos. Las incursoras es un libro que mira hacia el pasado y se proyecta hacia el futuro. Una obra llamada a convertirse en una referencia y obra de consulta ineludible para todas las personas interesadas en la literatura, la historia de las mujeres y la infancia. [",
+      "capa": "https://images.isbndb.com/covers/9720453485183.jpg",
+      "preco": null,
+      "assuntos": [],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "El ojo de Goliat",
+      "autores": [
+        "Diego Muzzio"
+      ],
+      "editora": "Las afueras",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412757095",
+      "isbn10": "8412757092",
+      "idioma": "es",
+      "paginas": 232,
+      "encadernacao": null,
+      "sinopse": "<p>Ambientada en las primeras décadas del siglo XX y con las secuelas de la Primera Guerra Mundial recientes, El ojo de Goliat narra el encuentro entre un psiquiatra y un paciente que ha enloquecido mientras inspeccionaba un faro situado en el sur del mundo. En este vínculo violento y cruel, se difuminará la frontera entre la cordura y la locura, el bien y el mal. Con ecos de Borges y Ocampo, la obra de Muzzio se inscribe en la tradición sobrenatural de Stevenson y Poe sin dejar de ser profundamente original. </p> <p> </p>",
+      "capa": "https://images.isbndb.com/covers/9721383485183.jpg",
+      "preco": 11.99,
+      "assuntos": [
+        "Fiction",
+        "Psychological"
+      ],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Vidas secas",
+      "autores": [
+        "Graciliano Ramos"
+      ],
+      "editora": "Las afueras",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412757088",
+      "isbn10": "8412757084",
+      "idioma": "es",
+      "paginas": 168,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/9721313485183.jpg",
+      "preco": null,
+      "assuntos": [],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Las vigilantes",
+      "autores": [
+        "Elvira Liceaga"
+      ],
+      "editora": "Las Afueras",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412945928",
+      "isbn10": "8412945921",
+      "idioma": "es",
+      "paginas": 302,
+      "encadernacao": "paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/11609713485183.jpg",
+      "preco": null,
+      "assuntos": [],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    },
+    {
+      "titulo": "Vida de Horacio",
+      "autores": [
+        "Mercedes Halfon"
+      ],
+      "editora": "Las Afueras",
+      "anoPublicacao": 2024,
+      "isbn13": "9788412642650",
+      "isbn10": "8412642651",
+      "idioma": "es",
+      "paginas": 223,
+      "encadernacao": "Paperback",
+      "sinopse": null,
+      "capa": "https://images.isbndb.com/covers/8576933485183.jpg",
+      "preco": null,
+      "assuntos": [],
+      "fonte": "api",
+      "pais": {
+        "pais": "Espanha",
+        "codigo": "ES"
+      }
+    }
+  ]
+}

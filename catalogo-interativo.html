@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo Espanha 2024-2026 | Prospecção de Tradução</title>
+  <style>
+    :root {
+      --bg-primary: #FAFAF8;
+      --bg-secondary: #F5F2ED;
+      --text-primary: #1A1A1A;
+      --text-secondary: #8B8B7F;
+      --text-tertiary: #AEAEA5;
+      --border: #D9CFBF;
+      --accent: #D97D3E;
+      --accent-light: #E8A878;
+      --success: #4A9D6F;
+      --neutral: #4A4A47;
+      --font-display: Georgia, serif;
+      --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "SF Mono", Monaco, "Courier New", monospace;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-primary: #1A1917;
+        --bg-secondary: #2A2622;
+        --text-primary: #F5F2ED;
+        --text-secondary: #A89F95;
+        --text-tertiary: #7A7070;
+        --border: #3D3530;
+        --accent: #E8A878;
+        --accent-light: #D97D3E;
+        --success: #6BC18F;
+        --neutral: #C5C0B5;
+      }
+    }
+
+    :root[data-theme="light"] {
+      --bg-primary: #FAFAF8;
+      --bg-secondary: #F5F2ED;
+      --text-primary: #1A1A1A;
+      --text-secondary: #8B8B7F;
+      --text-tertiary: #AEAEA5;
+      --border: #D9CFBF;
+      --accent: #D97D3E;
+      --accent-light: #E8A878;
+    }
+
+    :root[data-theme="dark"] {
+      --bg-primary: #1A1917;
+      --bg-secondary: #2A2622;
+      --text-primary: #F5F2ED;
+      --text-secondary: #A89F95;
+      --text-tertiary: #7A7070;
+      --border: #3D3530;
+      --accent: #E8A878;
+      --accent-light: #D97D3E;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-primary);
+      background: var(--bg-primary);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-primary);
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .header-content {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .header-title {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+      font-weight: 600;
+      letter-spacing: -0.5px;
+    }
+
+    .header-meta {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .meta-item {
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+
+    .meta-label {
+      color: var(--text-tertiary);
+      font-weight: 500;
+    }
+
+    .filters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.375rem;
+    }
+
+    .filter-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--text-tertiary);
+    }
+
+    select, input[type="text"] {
+      padding: 0.625rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      transition: border-color 0.2s;
+    }
+
+    select:focus, input[type="text"]:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .results-info {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      padding: 0.75rem 1rem;
+      background: var(--bg-secondary);
+      border-left: 3px solid var(--accent);
+      border-radius: 2px;
+    }
+
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .book-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .book-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .book-cover {
+      width: 100%;
+      height: 160px;
+      background: linear-gradient(135deg, var(--accent-light), var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.5rem;
+      opacity: 0.9;
+    }
+
+    .book-content {
+      padding: 1.25rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.875rem;
+    }
+
+    .book-title {
+      font-family: var(--font-display);
+      font-size: 1.125rem;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--text-primary);
+      letter-spacing: -0.3px;
+    }
+
+    .book-author {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      font-style: italic;
+    }
+
+    .book-editorial {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .book-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem 1rem;
+      font-size: 0.8125rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.875rem;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .meta-row-label {
+      font-weight: 600;
+      color: var(--text-tertiary);
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.3px;
+    }
+
+    .meta-row-value {
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.5rem;
+      border-radius: 3px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-pais {
+      background: rgba(217, 125, 62, 0.12);
+      color: var(--accent);
+    }
+
+    .badge-idioma {
+      background: rgba(74, 157, 111, 0.12);
+      color: var(--success);
+    }
+
+    .book-subjects {
+      font-size: 0.75rem;
+      color: var(--text-tertiary);
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+
+    .subject-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .subject-tag {
+      background: var(--bg-primary);
+      padding: 0.25rem 0.5rem;
+      border-radius: 2px;
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border);
+      padding: 2rem;
+      text-align: center;
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+      margin-top: 3rem;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 3rem 2rem;
+      color: var(--text-secondary);
+    }
+
+    .empty-state h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .filters {
+        grid-template-columns: 1fr;
+      }
+
+      .books-grid {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        padding: 1rem 1.25rem;
+      }
+
+      main {
+        padding: 1.25rem;
+      }
+
+      .header-title {
+        font-size: 1.375rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1 class="header-title">Catálogo Espanha 2024-2026</h1>
+      <div class="header-meta">
+        <div class="meta-item">
+          <span class="meta-label">📚 Títulos:</span>
+          <span id="total-count">28</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">🏠 Editoras:</span>
+          <span>8</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">📡 Fonte:</span>
+          <span>ISBNdb</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">📅 Atualizado:</span>
+          <span id="update-date"></span>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="filter-group">
+          <label class="filter-label">Editora</label>
+          <select id="filter-editora">
+            <option value="">Todas</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label">País</label>
+          <select id="filter-pais">
+            <option value="">Todos</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label">Idioma</label>
+          <select id="filter-idioma">
+            <option value="">Todos</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label">Buscar título</label>
+          <input type="text" id="filter-busca" placeholder="Buscar...">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="results-info" id="results-info"></div>
+    <div class="books-grid" id="books-grid"></div>
+    <div class="empty-state" id="empty-state" style="display:none;">
+      <h3>Nenhum resultado</h3>
+      <p>Tente ajustar seus filtros.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>Sobre este catálogo:</strong> Coleta automática via ISBNdb (28 títulos, 8 editoras, 2024-2026). Todos os metadados com rótulo "api" vêm diretamente da API; "país" é derivado do prefixo ISBN. Ausência de registro não significa que o livro não existe — o ISBNdb tem cobertura incompleta.</p>
+  </footer>
+
+  <script>
+    const catalogo = {metadata:{gerado:"2026-07-29T13:53:21.130Z",editoras:["Editorial Minúscula","Tusquets","Anagrama","Libros del Asteroide","Impedimenta","Ediciones Alpha Decay","Gatopardo Ediciones","Las Afueras"],anoMin:2024,anoMax:2026,totalTitulos:28,chamadaApiGastas:22},livros:[{titulo:"Cepillar al gato",autores:["Campbell, Jane"],editora:"Impedimenta",anoPublicacao:2026,isbn13:"9791387641658",idioma:"es",paginas:184,encadernacao:"Paperback",assuntos:["Literature & Fiction","Genre Fiction","Humor & Entertainment","Humor","Cats, Dogs & Animals"],pais:{codigo:"979-X",pais:"?"}},{titulo:"El experimento prohibido",autores:["Shattuck, Roger"],editora:"Gatopardo Ediciones",anoPublicacao:2026,isbn13:"9791399140651",idioma:"es",paginas:288,encadernacao:"Paperback",assuntos:["History","Education & Teaching","Schools & Teaching","Education Theory"],pais:{codigo:"979-X",pais:"?"}},{titulo:"Nuestros silencios: Por qué callamos",autores:["Joseph, Laurence"],editora:"Gatopardo Ediciones",anoPublicacao:2026,isbn13:"9791399108880",idioma:"es",preco:31.84,assuntos:["Politics & Social Sciences","Philosophy","Sociology","Death"],pais:{codigo:"979-X",pais:"?"}},{titulo:"Salvajinas",autores:["Filteau-Chiba, Gabrielle"],editora:"Editorial Minuscula, S.L.U.",anoPublicacao:2025,isbn13:"9791399004007",idioma:"es",paginas:320,encadernacao:"Paperback",assuntos:["Literature & Fiction","Genre Fiction"],pais:{codigo:"979-X",pais:"?"}},{titulo:"El devorador de papel",autores:["Franzosini, Edgardo"],editora:"Editorial Minuscula, S.L.U.",anoPublicacao:2025,isbn13:"9791399004045",idioma:"es",paginas:120,preco:30.48,assuntos:["Literature & Fiction","Genre Fiction"],pais:{codigo:"979-X",pais:"?"}},{titulo:"Salto mortal",autores:["Harris, MacDonald"],editora:"Gatopardo Ediciones",anoPublicacao:2025,isbn13:"9791399031096",idioma:"es",paginas:348,encadernacao:"paperback",assuntos:["Literature & Fiction","Genre Fiction"],pais:{codigo:"979-X",pais:"?"}},{titulo:"Prontos, listos, ya",autores:["Inés Bortagaray"],editora:"Las afueras",anoPublicacao:2025,isbn13:"9791399014778",idioma:"ca",paginas:88,assuntos:["Fiction"],pais:{codigo:"979-X",pais:"?"}},{titulo:"Piñen",autores:["Daniela Catrileo"],editora:"Las afueras",anoPublicacao:2025,isbn13:"9791399079937",idioma:"es",paginas:155,preco:28.22,assuntos:["Literature & Fiction","Genre Fiction"],pais:{codigo:"979-X",pais:"?"}},{titulo:"Indócil con faja",autores:["Laura Ortiz Gómez"],editora:"Tusquets",anoPublicacao:2025,isbn13:"9789876708593",idioma:"es",paginas:232,encadernacao:"Paperback",assuntos:[],pais:{pais:"Argentina",codigo:"AR"}},{titulo:"Kavanagh",autores:["Esther Cross"],editora:"Editorial Minúscula",anoPublicacao:2025,isbn13:"9788412831481",idioma:"es",paginas:169,encadernacao:"Paperback",assuntos:["Literature & Fiction","Genre Fiction"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Literatura, Lengua Y Lugar",autores:["Jaume Subirana"],editora:"Anagrama",anoPublicacao:2025,isbn13:"9788433946577",idioma:"es",paginas:120,encadernacao:"Paperback",assuntos:["Literature & Fiction","Essays & Correspondence","History & Criticism"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"La medida de nuestros días",autores:["Charlotte Delbo"],editora:"Libros del Asteroide",anoPublicacao:2025,isbn13:"9788410178434",idioma:"es",paginas:161,encadernacao:"Paperback",assuntos:["Literature & Fiction","Genre Fiction"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Cada Noche a Las Nueve",autores:["Julian Gloag"],editora:"Impedimenta",anoPublicacao:2025,isbn13:"9788419581747",idioma:"es",paginas:384,encadernacao:"Paperback",assuntos:["Literature & Fiction","Genre Fiction","Horror"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"La zorra",autores:["Bora Chung"],editora:"Ediciones Alpha Decay",anoPublicacao:2025,isbn13:"9788412891379",idioma:"es",paginas:160,encadernacao:"Paperback",assuntos:[],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Muerde a tus amigos",autores:["Eberstadt, Fernanda"],editora:"Gatopardo Ediciones",anoPublicacao:2025,isbn13:"9788412967616",idioma:"es",paginas:311,encadernacao:"Paperback",assuntos:["Religion & Spirituality","Politics & Social Sciences","Philosophy"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Historias fantásticas de islas verdaderas",autores:["Ernesto Franco"],editora:"Gatopardo Ediciones",anoPublicacao:2025,isbn13:"9788412967678",idioma:"es",paginas:171,encadernacao:"paperback",assuntos:["Literature & Fiction","Genre Fiction","World Literature"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Mambo",autores:["Alejandra Moffat"],editora:"Las Afueras",anoPublicacao:2025,isbn13:"9788412945942",idioma:"es",paginas:192,encadernacao:"Paperback",assuntos:[],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Nostra Senyora del Nil",autores:["Scholastique Mukasonga"],editora:"Editorial Minúscula",anoPublicacao:2024,isbn13:"9788412662078",idioma:"ca",paginas:252,encadernacao:"Paperback",assuntos:["Literature & Fiction","Genre Fiction"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Cuentos El gran cambiazo; Historias extraordinarias; Relatos de lo inesperado; Dos fábulas",autores:["Roald Dahl"],editora:"Anagrama",anoPublicacao:2024,isbn13:"9788433924216",idioma:"es",paginas:642,encadernacao:"Paperback",assuntos:["Literature & Fiction","Genre Fiction","Short Stories & Anthologies"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Un hambre insaciable",autores:["Chelsea G. Summers"],editora:"Ediciones Alpha Decay",anoPublicacao:2024,isbn13:"9788412645798",idioma:"es",paginas:312,encadernacao:"Paperback",assuntos:["Literature & Fiction","Genre Fiction"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"NO HEMOS VENIDO A DIVERTIRNOS",autores:["Nina Lykke"],editora:"Gatopardo Ediciones",anoPublicacao:2024,isbn13:"9788412796797",idioma:"es",paginas:256,encadernacao:"Paperback",assuntos:["Literature & Fiction","Genre Fiction"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Pasiones públicas, emociones privadas Escritos periodísticos",autores:["Charles Dickens"],editora:"Gatopardo ediciones",anoPublicacao:2024,isbn13:"9788412740387",idioma:"en",paginas:420,preco:11.99,assuntos:["Literary Collections","Essays"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Las esferas invisibles",autores:["Diego Muzzio"],editora:"Las Afueras",anoPublicacao:2024,isbn13:"9788412945935",idioma:"es",paginas:214,encadernacao:"paperback",assuntos:[],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Las incursoras mujeres, libros, infancia",autores:["Ana Garralón"],editora:"Las Afueras",anoPublicacao:2024,isbn13:"9788412757002",idioma:"es",paginas:252,encadernacao:"Paperback",assuntos:[],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"El ojo de Goliat",autores:["Diego Muzzio"],editora:"Las afueras",anoPublicacao:2024,isbn13:"9788412757095",idioma:"es",paginas:232,preco:11.99,assuntos:["Fiction","Psychological"],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Vidas secas",autores:["Graciliano Ramos"],editora:"Las afueras",anoPublicacao:2024,isbn13:"9788412757088",idioma:"es",paginas:168,encadernacao:"Paperback",assuntos:[],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Las vigilantes",autores:["Elvira Liceaga"],editora:"Las Afueras",anoPublicacao:2024,isbn13:"9788412945928",idioma:"es",paginas:302,encadernacao:"paperback",assuntos:[],pais:{pais:"Espanha",codigo:"ES"}},{titulo:"Vida de Horacio",autores:["Mercedes Halfon"],editora:"Las Afueras",anoPublicacao:2024,isbn13:"9788412642650",idioma:"es",paginas:223,encadernacao:"Paperback",assuntos:[],pais:{pais:"Espanha",codigo:"ES"}}]};
+
+    document.getElementById('update-date').textContent = new Date(catalogo.metadata.gerado).toLocaleDateString('pt-BR');
+
+    const editoras = [...new Set(catalogo.livros.map(l => l.editora))].sort();
+    const paises = [...new Set(catalogo.livros.map(l => l.pais?.pais || '?'))].sort();
+    const idiomas = [...new Set(catalogo.livros.map(l => l.idioma))].sort();
+
+    ['filter-editora','filter-pais','filter-idioma'].forEach(id => {
+      const select = document.getElementById(id);
+      const list = id === 'filter-editora' ? editoras : id === 'filter-pais' ? paises : idiomas;
+      list.forEach(item => {
+        const option = document.createElement('option');
+        option.value = item;
+        option.textContent = item;
+        select.appendChild(option);
+      });
+    });
+
+    const colors = ['#E8A878', '#D4A574', '#C0A170', '#AC9E6C', '#989A68', '#849664', '#709260'];
+    const getColor = (idx) => colors[idx % colors.length];
+
+    function renderBooks(livros) {
+      const grid = document.getElementById('books-grid');
+      const empty = document.getElementById('empty-state');
+      const info = document.getElementById('results-info');
+
+      if (livros.length === 0) {
+        grid.innerHTML = '';
+        empty.style.display = 'block';
+        info.textContent = 'Nenhum livro encontrado.';
+        return;
+      }
+
+      empty.style.display = 'none';
+      info.textContent = `Mostrando ${livros.length} de ${catalogo.livros.length} títulos`;
+
+      grid.innerHTML = livros.map((livro, idx) => `
+        <div class="book-card">
+          <div class="book-cover" style="background: linear-gradient(135deg, ${getColor(idx)}, ${getColor(idx+1)});">📖</div>
+          <div class="book-content">
+            <h3 class="book-title">${livro.titulo}</h3>
+            <p class="book-author">${livro.autores?.join(', ') || 'Autor desconhecido'}</p>
+            <p class="book-editorial">${livro.editora}</p>
+
+            <div class="book-meta">
+              <div class="meta-row">
+                <span class="meta-row-label">Ano</span>
+                <span class="meta-row-value">${livro.anoPublicacao || '—'}</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-row-label">ISBN</span>
+                <span class="meta-row-value"><a href="https://isbndb.com/book/${livro.isbn13}" target="_blank">${livro.isbn13}</a></span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-row-label">Idioma</span>
+                <span class="meta-row-value"><span class="badge badge-idioma">${livro.idioma.toUpperCase()}</span></span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-row-label">País</span>
+                <span class="meta-row-value"><span class="badge badge-pais">${livro.pais?.pais || '?'}</span></span>
+              </div>
+              ${livro.paginas ? `
+              <div class="meta-row">
+                <span class="meta-row-label">Páginas</span>
+                <span class="meta-row-value">${livro.paginas}</span>
+              </div>
+              ` : ''}
+              ${livro.preco ? `
+              <div class="meta-row">
+                <span class="meta-row-label">Preço</span>
+                <span class="meta-row-value">US$ ${livro.preco.toFixed(2)}</span>
+              </div>
+              ` : ''}
+            </div>
+
+            ${livro.assuntos && livro.assuntos.length > 0 ? `
+            <div class="book-subjects">
+              <span class="meta-row-label" style="display:block;margin-bottom:0.5rem;">Assuntos</span>
+              <div class="subject-list">
+                ${livro.assuntos.slice(0, 3).map(s => `<span class="subject-tag">${s}</span>`).join('')}
+                ${livro.assuntos.length > 3 ? `<span class="subject-tag" style="opacity:0.6;">+${livro.assuntos.length - 3}</span>` : ''}
+              </div>
+            </div>
+            ` : ''}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function applyFilters() {
+      const editora = document.getElementById('filter-editora').value;
+      const pais = document.getElementById('filter-pais').value;
+      const idioma = document.getElementById('filter-idioma').value;
+      const busca = document.getElementById('filter-busca').value.toLowerCase();
+
+      const filtrados = catalogo.livros.filter(livro => {
+        return (!editora || livro.editora === editora) &&
+               (!pais || livro.pais?.pais === pais) &&
+               (!idioma || livro.idioma === idioma) &&
+               (!busca || livro.titulo.toLowerCase().includes(busca) || livro.autores.some(a => a.toLowerCase().includes(busca)));
+      });
+
+      renderBooks(filtrados);
+    }
+
+    ['filter-editora', 'filter-pais', 'filter-idioma', 'filter-busca'].forEach(id => {
+      document.getElementById(id).addEventListener('change', applyFilters);
+      document.getElementById(id).addEventListener('keyup', applyFilters);
+    });
+
+    renderBooks(catalogo.livros);
+  </script>
+</body>
+</html>

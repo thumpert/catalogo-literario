@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "isbndb": {
+      "command": "node",
+      "args": ["/Users/thomashumpert/Claude/Projects/editora/isbndb-mcp.js"]
+    }
+  }
+}

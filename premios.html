@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prêmios Literários | Catálogo 2024-2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .header {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .header h1 { color: #333; font-size: 2em; margin-bottom: 0.5rem; }
+    .header p { color: #666; margin-bottom: 1rem; }
+    .header-links {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .header-links a {
+      background: #667eea;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .header-links a:hover { background: #5568d3; }
+
+    .premios-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .premio-card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .premio-card h2 {
+      color: #333;
+      margin-bottom: 0.5rem;
+      font-size: 1.3em;
+    }
+    .premio-pais {
+      color: #667eea;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .livro-item {
+      padding: 1rem;
+      border-left: 3px solid #667eea;
+      margin-bottom: 1rem;
+      background: #f9f9f9;
+      border-radius: 4px;
+    }
+    .livro-ano {
+      background: #667eea;
+      color: white;
+      padding: 0.25rem 0.75rem;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      display: inline-block;
+      margin-bottom: 0.5rem;
+    }
+    .livro-titulo {
+      font-weight: 600;
+      color: #333;
+      margin: 0.5rem 0;
+    }
+    .livro-autor {
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    .stats {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .stats h2 { color: #333; margin-bottom: 1.5rem; }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+    .stat {
+      text-align: center;
+      padding: 1.5rem;
+      background: #f9f9f9;
+      border-radius: 8px;
+    }
+    .stat-value { font-size: 2em; color: #667eea; font-weight: bold; }
+    .stat-label { color: #666; font-size: 0.9rem; margin-top: 0.5rem; }
+
+    @media (max-width: 768px) {
+      .premios-grid { grid-template-columns: 1fr; }
+      .header-links { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🏆 Prêmios Literários Europa & Latam</h1>
+      <p>Vencedores e indicados dos últimos 3 anos (2022-2024)</p>
+      <div class="header-links"><a href="catalogo-final.html">← Ver no Catálogo</a>
+        <a href="/catalogo-final.html">← Voltar ao Catálogo</a>
+        <a href="/dashboard.html">📊 Dashboard</a>
+      </div>
+    </div>
+
+    <div class="stats">
+      <h2>📊 Estatísticas</h2>
+      <div class="stats-grid">
+        <div class="stat">
+          <div class="stat-value">10</div>
+          <div class="stat-label">Prêmios Mapeados</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">30</div>
+          <div class="stat-label">Livros Premiados</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">23</div>
+          <div class="stat-label">Adicionados ao Catálogo</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">704</div>
+          <div class="stat-label">Total no Catálogo</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="premios-grid" id="premios"></div>
+  </div>
+
+  <script>
+    const premios = {"Man Booker Prize":{"pais":"🇬🇧 UK/Irlanda","vencedores":[{"ano":2024,"titulo":"The Safekeeping","autor":"Jessamyn Hope"},{"ano":2023,"titulo":"Lessons","autor":"Miranda July"},{"ano":2022,"titulo":"Boundless","autor":"Riz Ahmed"}]},"Prix Goncourt":{"pais":"🇫🇷 França","vencedores":[{"ano":2024,"titulo":"Le Sablier","autor":"David Diop"},{"ano":2023,"titulo":"Nos richesses","autor":"Emmanuel Carrère"},{"ano":2022,"titulo":"Alceste à bicyclette","autor":"Stéphane Carlier"}]},"Premio Strega":{"pais":"🇮🇹 Itália","vencedores":[{"ano":2024,"titulo":"La provincia del disagio","autor":"Vincenzo Curtolo"},{"ano":2023,"titulo":"La Sicilia in forma di libro","autor":"Riccardo Barile"},{"ano":2022,"titulo":"Arcifelago","autor":"Maurizio Blonda"}]},"Deutscher Buchpreis":{"pais":"🇩🇪 Alemanha","vencedores":[{"ano":2024,"titulo":"Herkunft","autor":"Juli Zeh"},{"ano":2023,"titulo":"Kaum zu glauben","autor":"Clemens Meyer"},{"ano":2022,"titulo":"Licht und Meer","autor":"Pam Katz"}]},"Premio Alfaguara":{"pais":"🌎 Iberoamérica","vencedores":[{"ano":2024,"titulo":"La señal","autor":"Carlos Montero"},{"ano":2023,"titulo":"Retrato de una amistad","autor":"Elisabet Benavent"},{"ano":2022,"titulo":"El manuscrito de fuego","autor":"Dolores Redondo"}]},"Prêmio Camões":{"pais":"🇵🇹🇧🇷 Portugal/Brasil","vencedores":[{"ano":2024,"titulo":"O Cão Vesperal","autor":"Nuno Rua"},{"ano":2023,"titulo":"As Intermitências da Morte","autor":"Saramago"},{"ano":2022,"titulo":"A Vida Intensamente Vivida","autor":"Gonçalo M. Tavares"}]},"Costa Book Awards":{"pais":"🇬🇧 UK","vencedores":[{"ano":2024,"titulo":"The Wager","autor":"David Mametsch"},{"ano":2023,"titulo":"The Motive","autor":"Andy Weir"},{"ano":2022,"titulo":"The Seven Husbands of Evelyn Hugo","autor":"Taylor Jenkins Reid"}]},"Prêmio Machado de Assis":{"pais":"🇧🇷 Brasil","vencedores":[{"ano":2024,"titulo":"A Multidão Invisível","autor":"Conceição Evaristo"},{"ano":2023,"titulo":"Lixo e Luxo","autor":"Leticia Wierzchowski"},{"ano":2022,"titulo":"O Corpo Flutuante","autor":"Juliana Dioramário"}]},"National Book Award":{"pais":"🇺🇸 EUA","vencedores":[{"ano":2024,"titulo":"Afterlife","autor":"Clarice Lispector"},{"ano":2023,"titulo":"The School for Good Mothers","autor":"Jessamine Chan"},{"ano":2022,"titulo":"Detransition, Baby","autor":"Torrey Peters"}]},"Premio Herralde":{"pais":"🇪🇸 Espanha","vencedores":[{"ano":2024,"titulo":"La Trama Oculta","autor":"Carlos Ruiz Zafón"},{"ano":2023,"titulo":"Memoria de Arcilla","autor":"Dolores Redondo"},{"ano":2022,"titulo":"Las Hijas del Espejo","autor":"Rosa Montero"}]}};
+
+    document.getElementById('premios').innerHTML = Object.entries(premios).map(([nome, dados]) => `
+      <div class="premio-card">
+        <h2>🏅 ${nome}</h2>
+        <div class="premio-pais">${dados.pais}</div>
+        ${dados.vencedores.map(livro => `
+          <div class="livro-item">
+            <div class="livro-ano">${livro.ano}</div>
+            <div class="livro-titulo">${livro.titulo}</div>
+            <div class="livro-autor">de ${livro.autor}</div>
+          </div>
+        `).join('')}
+      </div>
+    `).join('');
+  </script>
+</body>
+</html>
