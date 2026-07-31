@@ -245,6 +245,26 @@
       text-align: center;
       color: #999;
     }
+    th[data-column="pais"],
+    td.pais,
+    th[data-column="idioma"],
+    td.idioma,
+    th[data-column="paginas"],
+    td.paginas {
+      display: table-cell;
+      transition: all 0.3s ease;
+    }
+    .colunas-escondidas th[data-column="pais"],
+    .colunas-escondidas td.pais,
+    .colunas-escondidas th[data-column="idioma"],
+    .colunas-escondidas td.idioma,
+    .colunas-escondidas th[data-column="paginas"],
+    .colunas-escondidas td.paginas {
+      display: none;
+    }
+    .colunas-escondidas th[data-column="resenha"] {
+      width: 44% !important;
+    }
     @media (max-width: 768px) {
       table {
         font-size: 0.85rem;
@@ -324,6 +344,11 @@
         <label for="busca">Buscar título ou autor</label>
         <input type="text" id="busca" placeholder="ex: Covacich" onkeyup="filtrar()">
       </div>
+
+      <div class="filter-group" style="display: flex; align-items: center; gap: 0.5rem;">
+        <input type="checkbox" id="mostrarColunas" checked onchange="toggleColunas()">
+        <label for="mostrarColunas" style="margin: 0; cursor: pointer;">País, Idioma, Páginas</label>
+      </div>
     </div>
 
     <div class="info" id="info"></div>
@@ -337,10 +362,10 @@
             <th style="width: 10%;">Autor</th>
             <th style="width: 8%;">Editora</th>
             <th style="width: 4%;">Ano</th>
-            <th style="width: 4%;">País</th>
-            <th style="width: 4%;">Idioma</th>
-            <th style="width: 4%;">Págs</th>
-            <th style="width: 32%;">Resenha</th>
+            <th style="width: 4%;" data-column="pais">País</th>
+            <th style="width: 4%;" data-column="idioma">Idioma</th>
+            <th style="width: 4%;" data-column="paginas">Págs</th>
+            <th style="width: 32%;" data-column="resenha">Resenha</th>
             <th style="width: 14%;">Tags</th>
           </tr>
         </thead>
@@ -503,8 +528,8 @@
           </td>
           <td class="publisher">${livro.e}</td>
           <td>${livro.y || '—'}</td>
-          <td><span class="badge">${livro.p}</span></td>
-          <td><span class="badge">${livro.l.toUpperCase()}</span></td>
+          <td class="pais"><span class="badge">${livro.p}</span></td>
+          <td class="idioma"><span class="badge">${livro.l.toUpperCase()}</span></td>
           <td class="paginas">${livro.pg || '—'}</td>
           <td class="resenha" data-full="${livro.r || 'Sem resenha disponível'}">${livro.r ? livro.r.substring(0, 200) + (livro.r.length > 200 ? '...' : '') : '—'}</td>
           <td class="tags">${livro.tg && livro.tg.length > 0 ? livro.tg.map(t => `<span class="tag">${t}</span>`).join('') : '—'}</td>
@@ -519,6 +544,16 @@
       if (autor && autor !== '—') {
         filtroAutorAtivo = autor;
         filtrarPorAutor(autor);
+      }
+    }
+
+    function toggleColunas() {
+      const checkbox = document.getElementById('mostrarColunas');
+      const table = document.querySelector('table');
+      if (checkbox.checked) {
+        table.classList.remove('colunas-escondidas');
+      } else {
+        table.classList.add('colunas-escondidas');
       }
     }
 
