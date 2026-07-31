@@ -53,13 +53,14 @@
       margin-bottom: 2rem;
       box-shadow: 0 10px 30px rgba(0,0,0,0.1);
     }
-    .busca-grupo {
+    .busca-wrapper {
       display: flex;
-      gap: 1rem;
-      align-items: flex-end;
+      gap: 0.75rem;
+      position: relative;
     }
     .input-wrapper {
       flex: 1;
+      position: relative;
     }
     .input-wrapper label {
       display: block;
@@ -82,17 +83,21 @@
     }
     .sugestoes {
       position: absolute;
-      background: white;
-      border: 1px solid #e0e0e0;
-      border-radius: 6px;
-      max-height: 300px;
-      overflow-y: auto;
-      width: 100%;
-      z-index: 1000;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
       top: 100%;
       left: 0;
       right: 0;
+      background: white;
+      border: 1px solid #e0e0e0;
+      border-top: none;
+      border-radius: 0 0 6px 6px;
+      max-height: 300px;
+      overflow-y: auto;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      display: none;
+    }
+    .sugestoes.visible {
+      display: block;
     }
     .sugestao-item {
       padding: 0.75rem 1rem;
@@ -102,6 +107,22 @@
     }
     .sugestao-item:hover {
       background: #f5f5f5;
+    }
+    .btn-buscar {
+      padding: 0.75rem 1.5rem;
+      background: #667eea;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background 0.2s;
+      align-self: flex-end;
+      height: 40px;
+    }
+    .btn-buscar:hover {
+      background: #5568d3;
     }
     .info {
       background: white;
@@ -190,13 +211,8 @@
       text-align: center;
       color: #999;
     }
-    .autocomplete-wrapper {
-      position: relative;
-      flex: 1;
-      z-index: 100;
-    }
-    .input-wrapper {
-      position: relative;
+    #resultados {
+      min-height: 100px;
     }
   </style>
 </head>
@@ -217,17 +233,13 @@
     </div>
 
     <div class="busca-container">
-      <div class="busca-grupo">
-        <div class="autocomplete-wrapper">
-          <div class="input-wrapper">
-            <label for="autorBusca">Digite o nome do autor:</label>
-            <div style="display: flex; gap: 0.75rem;">
-              <input type="text" id="autorBusca" placeholder="ex: Gabriel García Márquez, Chimamanda Ngozi Adichie..." onkeyup="buscarAutor()" onkeydown="if(event.key==='Enter') buscarPorNome()" autocomplete="off" style="flex: 1;">
-              <button onclick="buscarPorNome()" style="padding: 0.75rem 1.5rem; background: #667eea; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; transition: 0.2s;" onmouseover="this.style.background='#5568d3'" onmouseout="this.style.background='#667eea'">🔍 Buscar</button>
-            </div>
-            <div class="sugestoes" id="sugestoes" style="display: none;"></div>
-          </div>
+      <div class="busca-wrapper">
+        <div class="input-wrapper">
+          <label for="autorBusca">Digite o nome do autor:</label>
+          <input type="text" id="autorBusca" placeholder="ex: Gabriel García Márquez, Chimamanda..." autocomplete="off">
+          <div class="sugestoes" id="sugestoes"></div>
         </div>
+        <button class="btn-buscar" onclick="executarBusca()">🔍 Buscar</button>
       </div>
     </div>
 
@@ -238,7 +250,7 @@
     const livros = JSON.parse('[DATA_PLACEHOLDER]');
     let listaAutores = [];
 
-    function setup() {
+    function inicializar() {
       const autoresSet = new Set();
       livros.forEach(l => {
         if (l.a && Array.isArray(l.a)) {
@@ -246,84 +258,57 @@
         }
       });
       listaAutores = Array.from(autoresSet).sort();
+
+      const input = document.getElementById('autorBusca');
+      input.addEventListener('input', mostrarSugestoes);
+      input.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') executarBusca();
+      });
     }
 
-    function buscarPorNome() {
-      const input = document.getElementById('autorBusca').value.toLowerCase().trim();
-
-      if (input.length === 0) {
-        alert('Por favor, digite um nome de autor');
-        return;
-      }
-
-      // Tentar encontrar autor exato primeiro
-      let autorEncontrado = listaAutores.find(a => a.toLowerCase() === input);
-
-      // Se não encontrar exato, tentar encontrar parcial
-      if (!autorEncontrado) {
-        const parciais = listaAutores.filter(a => a.toLowerCase().includes(input));
-        if (parciais.length > 0) {
-          autorEncontrado = parciais[0];
-        }
-      }
-
-      if (autorEncontrado) {
-        document.getElementById('autorBusca').value = autorEncontrado;
-        document.getElementById('sugestoes').style.display = 'none';
-        mostrarResultados(autorEncontrado);
-      } else {
-        document.getElementById('resultados').innerHTML = '<div class="empty">Nenhum autor encontrado com esse nome</div>';
-      }
-    }
-
-    function buscarAutor() {
-      const input = document.getElementById('autorBusca').value.toLowerCase().trim();
+    function mostrarSugestoes() {
+      const input = document.getElementById('autorBusca').value.trim().toLowerCase();
       const sugestoesDiv = document.getElementById('sugestoes');
-      const resultadosDiv = document.getElementById('resultados');
 
-      if (input.length === 0) {
-        sugestoesDiv.style.display = 'none';
-        resultadosDiv.innerHTML = '';
+      if (input.length < 2) {
+        sugestoesDiv.classList.remove('visible');
         return;
       }
 
-      // Mostrar sugestões
-      const sugestoesFiltradas = listaAutores.filter(a =>
+      const filtradas = listaAutores.filter(a =>
         a.toLowerCase().includes(input)
       ).slice(0, 10);
 
-      if (sugestoesFiltradas.length > 0) {
-        sugestoesDiv.innerHTML = sugestoesFiltradas.map(autor =>
+      if (filtradas.length > 0) {
+        sugestoesDiv.innerHTML = filtradas.map(autor =>
           `<div class="sugestao-item" onclick="selecionarAutor('${autor.replace(/'/g, "\\'")}')">${autor}</div>`
         ).join('');
-        sugestoesDiv.style.display = 'block';
+        sugestoesDiv.classList.add('visible');
       } else {
-        sugestoesDiv.style.display = 'none';
-      }
-
-      // Se exatamente um autor, mostrar resultados
-      const autorExato = listaAutores.find(a => a.toLowerCase() === input);
-      if (autorExato) {
-        mostrarResultados(autorExato);
-        sugestoesDiv.style.display = 'none';
+        sugestoesDiv.classList.remove('visible');
       }
     }
 
     function selecionarAutor(autor) {
       document.getElementById('autorBusca').value = autor;
-      document.getElementById('sugestoes').style.display = 'none';
-      mostrarResultados(autor);
+      document.getElementById('sugestoes').classList.remove('visible');
+      executarBusca();
     }
 
-    function mostrarResultados(autor) {
+    function executarBusca() {
+      const input = document.getElementById('autorBusca').value.trim();
+
+      if (!input) {
+        document.getElementById('resultados').innerHTML = '<div class="empty">Digite um nome de autor para buscar</div>';
+        return;
+      }
+
       const livrosPorAutor = livros.filter(livro =>
-        livro.a && livro.a.some(a => a.toLowerCase() === autor.toLowerCase())
+        livro.a && livro.a.some(a => a.toLowerCase().includes(input.toLowerCase()))
       );
 
-      const resultadosDiv = document.getElementById('resultados');
-
       if (livrosPorAutor.length === 0) {
-        resultadosDiv.innerHTML = '<div class="empty">Nenhum livro encontrado</div>';
+        document.getElementById('resultados').innerHTML = '<div class="empty">Nenhum autor encontrado com esse nome</div>';
         return;
       }
 
@@ -332,10 +317,9 @@
 
       let html = `
         <div class="autor-header">
-          <h2>${autor}</h2>
+          <h2>${livrosPorAutor[0].a[0]}</h2>
           <p>📚 ${livrosPorAutor.length} edições | 🌍 ${paises.size} país(es) | 🏢 ${editoras.size} editora(s)</p>
         </div>
-
         <div class="table-wrapper">
           <table>
             <thead>
@@ -356,6 +340,7 @@
       livrosPorAutor.forEach(livro => {
         const capaHTML = livro.c ? `<img src="${livro.c}" alt="Capa" class="capa-thumb">` : '—';
         const sinopseTexto = livro.sn ? livro.sn.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim() : livro.r || 'Sem resenha';
+        const preview = sinopseTexto.substring(0, 300) + (sinopseTexto.length > 300 ? '...' : '');
 
         html += `
           <tr>
@@ -366,7 +351,7 @@
             <td><span class="badge">${livro.l.toUpperCase()}</span></td>
             <td>${livro.y || '—'}</td>
             <td>${livro.pg || '—'}</td>
-            <td>${sinopseTexto.substring(0, 300) + (sinopseTexto.length > 300 ? '...' : '')}</td>
+            <td>${preview}</td>
           </tr>
         `;
       });
@@ -377,10 +362,10 @@
         </div>
       `;
 
-      resultadosDiv.innerHTML = html;
+      document.getElementById('resultados').innerHTML = html;
     }
 
-    setup();
+    inicializar();
   </script>
 </body>
 </html>
