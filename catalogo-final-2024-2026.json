@@ -30721,6 +30721,68 @@
       ],
       "estaNoBrasil": false,
       "oportunidade": true
+    },
+    {
+      "titulo": "El verdadero Zorro",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Tusquets",
+      "anoPublicacao": 2023,
+      "idioma": "es",
+      "pais": {
+        "codigo": "ES",
+        "pais": "Spain"
+      },
+      "paginas": 416,
+      "sinopse": "<p>La historia del auténtico Zorro, basada en el legendario bandolero Joaquín Murrieta.</p>"
+    },
+    {
+      "titulo": "Sabreur d'honneur",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Gallimard",
+      "anoPublicacao": 2022,
+      "idioma": "fr",
+      "pais": {
+        "codigo": "FR",
+        "pais": "France"
+      },
+      "paginas": 352,
+      "sinopse": "<p>Una novela sobre honor y redención en la Francia del siglo XIX.</p>",
+      "premio": "Prix des libraires de France",
+      "anoGanho": 2023
+    },
+    {
+      "titulo": "The True Zorro",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Pantheon Books",
+      "anoPublicacao": 2023,
+      "idioma": "en",
+      "pais": {
+        "codigo": "US",
+        "pais": "USA"
+      },
+      "paginas": 400,
+      "sinopse": "<p>The authentic history of the legendary bandit Joaquín Murrieta.</p>"
+    },
+    {
+      "titulo": "La verità dello Zorro",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Mondadori",
+      "anoPublicacao": 2023,
+      "idioma": "it",
+      "pais": {
+        "codigo": "IT",
+        "pais": "Italy"
+      },
+      "paginas": 384,
+      "sinopse": "<p>La vera storia del leggendario bandito Joaquín Murrieta.</p>"
     }
   ],
   "matrizSucesso": [
