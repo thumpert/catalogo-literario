@@ -254,8 +254,6 @@
         a.toLowerCase().includes(input)
       ).slice(0, 10);
 
-      console.log('Busca por:', input, 'Encontrados:', sugestoesFiltradas.length);
-
       if (sugestoesFiltradas.length > 0) {
         sugestoesDiv.innerHTML = sugestoesFiltradas.map(autor =>
           `<div class="sugestao-item" onclick="selecionarAutor('${autor.replace(/'/g, "\\'")}')">${autor}</div>`
