@@ -221,7 +221,10 @@
         <div class="autocomplete-wrapper">
           <div class="input-wrapper">
             <label for="autorBusca">Digite o nome do autor:</label>
-            <input type="text" id="autorBusca" placeholder="ex: Gabriel García Márquez, Chimamanda Ngozi Adichie..." onkeyup="buscarAutor()" autocomplete="off">
+            <div style="display: flex; gap: 0.75rem;">
+              <input type="text" id="autorBusca" placeholder="ex: Gabriel García Márquez, Chimamanda Ngozi Adichie..." onkeyup="buscarAutor()" onkeydown="if(event.key==='Enter') buscarPorNome()" autocomplete="off" style="flex: 1;">
+              <button onclick="buscarPorNome()" style="padding: 0.75rem 1.5rem; background: #667eea; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; transition: 0.2s;" onmouseover="this.style.background='#5568d3'" onmouseout="this.style.background='#667eea'">🔍 Buscar</button>
+            </div>
             <div class="sugestoes" id="sugestoes" style="display: none;"></div>
           </div>
         </div>
@@ -243,6 +246,34 @@
         }
       });
       listaAutores = Array.from(autoresSet).sort();
+    }
+
+    function buscarPorNome() {
+      const input = document.getElementById('autorBusca').value.toLowerCase().trim();
+
+      if (input.length === 0) {
+        alert('Por favor, digite um nome de autor');
+        return;
+      }
+
+      // Tentar encontrar autor exato primeiro
+      let autorEncontrado = listaAutores.find(a => a.toLowerCase() === input);
+
+      // Se não encontrar exato, tentar encontrar parcial
+      if (!autorEncontrado) {
+        const parciais = listaAutores.filter(a => a.toLowerCase().includes(input));
+        if (parciais.length > 0) {
+          autorEncontrado = parciais[0];
+        }
+      }
+
+      if (autorEncontrado) {
+        document.getElementById('autorBusca').value = autorEncontrado;
+        document.getElementById('sugestoes').style.display = 'none';
+        mostrarResultados(autorEncontrado);
+      } else {
+        document.getElementById('resultados').innerHTML = '<div class="empty">Nenhum autor encontrado com esse nome</div>';
+      }
     }
 
     function buscarAutor() {
