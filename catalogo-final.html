@@ -333,16 +333,15 @@
         <thead>
           <tr>
             <th style="width: 6%;">Capa</th>
-            <th style="width: 18%;">Título</th>
+            <th style="width: 12%;">Título</th>
             <th style="width: 10%;">Autor</th>
             <th style="width: 8%;">Editora</th>
             <th style="width: 4%;">Ano</th>
             <th style="width: 4%;">País</th>
             <th style="width: 4%;">Idioma</th>
             <th style="width: 4%;">Págs</th>
-            <th style="width: 22%;">Resenha</th>
+            <th style="width: 32%;">Resenha</th>
             <th style="width: 14%;">Tags</th>
-            <th style="width: 6%;">ISBN13</th>
           </tr>
         </thead>
         <tbody id="tbody"></tbody>
@@ -509,7 +508,6 @@
           <td class="paginas">${livro.pg || '—'}</td>
           <td class="resenha" data-full="${livro.r || 'Sem resenha disponível'}">${livro.r ? livro.r.substring(0, 120) + (livro.r.length > 120 ? '...' : '') : '—'}</td>
           <td class="tags">${livro.tg && livro.tg.length > 0 ? livro.tg.map(t => `<span class="tag">${t}</span>`).join('') : '—'}</td>
-          <td><a href="https://isbndb.com/book/${livro.i}" target="_blank" style="color: #667eea; text-decoration: none; font-size: 0.85rem;">${livro.i}</a></td>
         </tr>
       `;
       }).join('');
