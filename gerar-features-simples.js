@@ -49,4 +49,11 @@ const comparadorHTML = `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>
 fs.writeFileSync('./comparador-editoras.html', comparadorHTML);
 console.log('✅ comparador-editoras.html');
 
-console.log('\n✅ 4 páginas de Features geradas!');
+// 5. ANALYTICS (com dados dinâmicos)
+let analyticsHTML = fs.readFileSync('./analytics.html', 'utf8');
+analyticsHTML = analyticsHTML.replace('[DATA_PLACEHOLDER]', JSON.stringify(data.livros));
+analyticsHTML = analyticsHTML.replace('data[0]?.comparador || []', JSON.stringify(data.comparadorEditoras || []));
+fs.writeFileSync('./analytics.html', analyticsHTML);
+console.log('✅ analytics.html');
+
+console.log('\n✅ 5 páginas de Features geradas!');
