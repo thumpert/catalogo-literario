@@ -30723,66 +30723,20 @@
       "oportunidade": true
     },
     {
-      "titulo": "El verdadero Zorro",
+      "titulo": "O que sei de você",
       "autores": [
         "Éric Chacour"
       ],
-      "editora": "Tusquets",
-      "anoPublicacao": 2023,
-      "idioma": "es",
+      "editora": "DBA Literatura",
+      "anoPublicacao": 2024,
+      "idioma": "pt",
       "pais": {
-        "codigo": "ES",
-        "pais": "Spain"
+        "codigo": "BR",
+        "pais": "Brazil"
       },
-      "paginas": 416,
-      "sinopse": "<p>La historia del auténtico Zorro, basada en el legendario bandolero Joaquín Murrieta.</p>"
-    },
-    {
-      "titulo": "Sabreur d'honneur",
-      "autores": [
-        "Éric Chacour"
-      ],
-      "editora": "Gallimard",
-      "anoPublicacao": 2022,
-      "idioma": "fr",
-      "pais": {
-        "codigo": "FR",
-        "pais": "France"
-      },
-      "paginas": 352,
-      "sinopse": "<p>Una novela sobre honor y redención en la Francia del siglo XIX.</p>",
-      "premio": "Prix des libraires de France",
-      "anoGanho": 2023
-    },
-    {
-      "titulo": "The True Zorro",
-      "autores": [
-        "Éric Chacour"
-      ],
-      "editora": "Pantheon Books",
-      "anoPublicacao": 2023,
-      "idioma": "en",
-      "pais": {
-        "codigo": "US",
-        "pais": "USA"
-      },
-      "paginas": 400,
-      "sinopse": "<p>The authentic history of the legendary bandit Joaquín Murrieta.</p>"
-    },
-    {
-      "titulo": "La verità dello Zorro",
-      "autores": [
-        "Éric Chacour"
-      ],
-      "editora": "Mondadori",
-      "anoPublicacao": 2023,
-      "idioma": "it",
-      "pais": {
-        "codigo": "IT",
-        "pais": "Italy"
-      },
-      "paginas": 384,
-      "sinopse": "<p>La vera storia del leggendario bandito Joaquín Murrieta.</p>"
+      "paginas": 272,
+      "sinopse": "<p>Narrada em segunda pessoa por uma voz que só se revela mais adiante, a história de Tarek tem como ponto de inflexão o romance secreto e confituoso que ele vive com Ali, seu ajudante. Parte de uma família patriarcal levantina, Tarek é forçado a confrontar seus sentimentos e as implicações destes em meio ao contexto político instável de um Egito marcado pela Guerra dos Seis Dias, em 1967, e pelo conservadorismo crescente das décadas seguintes. Em uma tecitura sensível, O que sei de você entrelaça vidas fragmentadas pelo silêncio e busca não apenas juntar os pedaços, mas limpar a ferida.</p>",
+      "resenha": "Romance épico e visceral sobre identidade, amor e política no Egito moderno"
     }
   ],
   "matrizSucesso": [
