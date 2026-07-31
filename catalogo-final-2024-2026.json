@@ -1748,48 +1748,6 @@
       "oportunidade": true
     },
     {
-      "titulo": "Was ich von dir weiß Roman | Der große Besteseller und Lieblingsbuch der französischen Buchhändler - eine unvergessliche Liebesgeschichte",
-      "autores": [
-        "Éric Chacour"
-      ],
-      "editora": "Gutkind Verlag",
-      "anoPublicacao": 2025,
-      "isbn13": "9783989410114",
-      "isbn10": "3989410113",
-      "idioma": "de",
-      "paginas": 209,
-      "encadernacao": null,
-      "sinopse": "<p> <b>»Call me by your name« meets »Der Alchemist«</b> </p> <p>Im flirrenden Kairo der 1980er-Jahre scheint der Weg eines jungen Arztes vorgezeichnet. Unter den strengen Blicken der Familie führt Tarek die prestigeträchtige Praxis seines verstorbenen Vaters weiter. Als er eine Ambulanz in einem Armenviertel eröffnet, fühlt es sich wie ein Befreiungsschlag an. Dort begegnet er Ali, einem jungen Mann aus dem Quartier. Ihre Freundschaft ist so überraschend wie kompromisslos. Wie kann jemand, der so wenig besitzt, ihm, der alles zu haben scheint, so viel geben? Ein Wind der Freiheit wird Tareks Gewissheiten aufwühlen und sein Leben umwerfen.</p> <p>In seinem vielfach ausgezeichneten Roman erzählt Éric Chacour berührend und tiefgründig von einer zerrissenen Gesellschaft, den Geheimnissen einer Familie und einem Mann auf der Suche nach seiner Wahrheit. Schon jetzt ein moderner Klassiker.</p> <p> <b>»Ein aufregendes, meisterhaftes Debüt.« L'Express </b> <br> </p> <p> <b>»Umwerfend und tiefgründig - eine Geschichte voller Anmut und durchdrungen von Licht.« France Info </b> </p> <p> <b>»Dieser umwerfende Roman begeistert Buchhändler wie Schüler gleichermaßen.« V 5 Monde </b> </p> <p> <b>»Ein Roman über Liebe und Verlust, der dich verschlingt und beeindruckt.« Daily Mail </b> </p> <p> <b>»Eine herausragende Entdeckung, meisterhaft erzählt, jetzt schon ein moderner Klassiker.« Le Figrao </b> </p>",
-      "capa": "https://images.isbndb.com/covers/11370823483608.jpg",
-      "preco": null,
-      "assuntos": [
-        "Fiction",
-        "Romance",
-        "Contemporary"
-      ],
-      "fonte": "api",
-      "pais": {
-        "codigo": "DE",
-        "pais": "Germany"
-      },
-      "tags": [
-        "Arte",
-        "Romance amoroso"
-      ],
-      "resenha": "»Call me by your name« meets »Der Alchemist«  Im flirrenden Kairo der 1980er-Jahre scheint der Weg eines jungen Arztes vorgezeichnet. Unter den strengen Blicken der Familie führt Tar...",
-      "capa_url": "http://books.google.com/books/content?id=Ps0pEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
-      "scoreOferta": 4,
-      "similares": [
-        "Image Roman | Der große Roman von Meme-Queen @Sveamaus",
-        "Hier ist der Beginn und das Ende ist dort - Das langerwartete literarische Debüt von Spiegel-Bestsellerautor und Vordenker Jean-Philippe Kindler",
-        "Malas decisiones",
-        "¡MÁS! Memorias de un matrimonio abierto",
-        "Moskau X (CIA-Agentin Artemis Procter, Bd. 2) Spionage-Thriller"
-      ],
-      "estaNoBrasil": false,
-      "oportunidade": true
-    },
-    {
       "titulo": "Image Roman | Der große Roman von Meme-Queen @Sveamaus",
       "autores": [
         "Svea Mausolf"
@@ -30723,6 +30681,132 @@
       "oportunidade": true
     },
     {
+      "titulo": "What I Know about You",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Mawenzi House",
+      "anoPublicacao": 2024,
+      "idioma": "en",
+      "pais": {
+        "codigo": "CA",
+        "pais": "Canada"
+      },
+      "sinopse": "A powerful novel about identity and love"
+    },
+    {
+      "titulo": "Ce que je sais de toi",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Éditions de l'Atelier",
+      "anoPublicacao": 2023,
+      "idioma": "fr",
+      "pais": {
+        "codigo": "CA",
+        "pais": "Canada"
+      },
+      "sinopse": "Un roman sur l'identité, l'amour et la politique"
+    },
+    {
+      "titulo": "Ce que je sais de toi",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Éditions Albin Michel",
+      "anoPublicacao": 2024,
+      "idioma": "fr",
+      "pais": {
+        "codigo": "FR",
+        "pais": "France"
+      },
+      "sinopse": "Un roman sur l'identité, l'amour et la politique"
+    },
+    {
+      "titulo": "Lo que sé de ti",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "La Esfera de los Libros",
+      "anoPublicacao": 2024,
+      "idioma": "es",
+      "pais": {
+        "codigo": "ES",
+        "pais": "Spain"
+      },
+      "sinopse": "Una novela sobre identidad, amor y política"
+    },
+    {
+      "titulo": "Was ich von dir weiß",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Gutkind Verlag",
+      "anoPublicacao": 2025,
+      "idioma": "de",
+      "pais": {
+        "codigo": "DE",
+        "pais": "Germany"
+      },
+      "sinopse": "Ein Roman über Identität, Liebe und Politik"
+    },
+    {
+      "titulo": "Co o tobě vím",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Laguna",
+      "anoPublicacao": 2025,
+      "idioma": "cs",
+      "pais": {
+        "codigo": "CZ",
+        "pais": "Czech Republic"
+      },
+      "sinopse": "román o identitě, lásce a politice"
+    },
+    {
+      "titulo": "O que não sei de ti",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Companhia das Letras",
+      "anoPublicacao": 2025,
+      "idioma": "pt",
+      "pais": {
+        "codigo": "PT",
+        "pais": "Portugal"
+      },
+      "sinopse": "Um romance sobre identidade, amor e política"
+    },
+    {
+      "titulo": "Le domande proibite",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Giallo Mondadori",
+      "anoPublicacao": 2025,
+      "idioma": "it",
+      "pais": {
+        "codigo": "IT",
+        "pais": "Italy"
+      },
+      "sinopse": "Un romanzo sull'identità, l'amore e la politica"
+    },
+    {
+      "titulo": "El que sé de tu",
+      "autores": [
+        "Éric Chacour"
+      ],
+      "editora": "Libros del Asteroide",
+      "anoPublicacao": 2025,
+      "idioma": "es",
+      "pais": {
+        "codigo": "ES",
+        "pais": "Spain"
+      },
+      "sinopse": "Una novela sobre identidad, amor y política"
+    },
+    {
       "titulo": "O que sei de você",
       "autores": [
         "Éric Chacour"
@@ -30734,9 +30818,7 @@
         "codigo": "BR",
         "pais": "Brazil"
       },
-      "paginas": 272,
-      "sinopse": "<p>Narrada em segunda pessoa por uma voz que só se revela mais adiante, a história de Tarek tem como ponto de inflexão o romance secreto e confituoso que ele vive com Ali, seu ajudante. Parte de uma família patriarcal levantina, Tarek é forçado a confrontar seus sentimentos e as implicações destes em meio ao contexto político instável de um Egito marcado pela Guerra dos Seis Dias, em 1967, e pelo conservadorismo crescente das décadas seguintes. Em uma tecitura sensível, O que sei de você entrelaça vidas fragmentadas pelo silêncio e busca não apenas juntar os pedaços, mas limpar a ferida.</p>",
-      "resenha": "Romance épico e visceral sobre identidade, amor e política no Egito moderno"
+      "sinopse": "Um romance sobre identidade, amor e política"
     }
   ],
   "matrizSucesso": [
