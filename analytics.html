@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics - Catálogo de Livros</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .header {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .header h1 { color: #333; margin-bottom: 0.5rem; }
+    .header-nav {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+    .header-nav a {
+      background: #667eea;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: 0.2s;
+    }
+    .header-nav a:hover { background: #5568d3; }
+    .header-nav a.active { background: #764ba2; }
+
+    .tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+      background: white;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: #f0f4ff;
+      color: #667eea;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+    .tab-btn:hover { background: #e0ecff; }
+    .tab-btn.active { background: #667eea; color: white; }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .card h2 { color: #333; margin-bottom: 1rem; font-size: 1.5em; }
+
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .score-item {
+      background: #f9f9f9;
+      border-left: 4px solid #667eea;
+      padding: 1rem;
+      border-radius: 6px;
+    }
+    .score-item .titulo { font-weight: 600; color: #333; font-size: 0.95em; }
+    .score-item .score { font-size: 2em; color: #667eea; font-weight: 700; margin: 0.5rem 0; }
+    .score-item .autor { font-size: 0.85em; color: #666; }
+    .score-item .motivo { font-size: 0.8em; color: #999; margin-top: 0.5rem; }
+
+    .stat-box {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    .stat-box .numero { font-size: 2.5em; font-weight: 700; }
+    .stat-box .label { font-size: 0.9em; opacity: 0.9; margin-top: 0.5rem; }
+
+    .comparador {
+      overflow-x: auto;
+      margin-top: 1rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9em;
+    }
+    th, td { padding: 0.75rem; text-align: left; border-bottom: 1px solid #e0e0e0; }
+    th { background: #f9f9f9; font-weight: 600; color: #333; }
+    tr:hover { background: #fafafa; }
+
+    .badge {
+      display: inline-block;
+      background: #e8f0ff;
+      color: #667eea;
+      padding: 0.3rem 0.8rem;
+      border-radius: 12px;
+      font-size: 0.8em;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .header-nav { flex-direction: column; }
+      .score-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📊 Analytics - Catálogo Estratégico</h1>
+      <p>Análise de Potencial, Tendências e Performance de Editoras</p>
+      <div class="header-nav">
+        <a href="index.html">🏠 Início</a>
+        <a href="catalogo-final.html">📖 Catálogo</a>
+        <a href="dashboard.html">📊 Dashboard</a>
+        <a href="analytics.html" class="active">🎯 Analytics</a>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="mostrarTab('score')">Score de Potencial</button>
+      <button class="tab-btn" onclick="mostrarTab('comparador')">Comparador Editoras</button>
+      <button class="tab-btn" onclick="mostrarTab('oportunidades')">Oportunidades Brasil</button>
+    </div>
+
+    <!-- TAB 1: SCORE -->
+    <div id="score" class="tab-content">
+      <div class="card">
+        <h2>🎯 Score de Potencial (0-5)</h2>
+
+        <div class="stat-box">
+          <div class="numero" id="countScore4">0</div>
+          <div class="label">Livros com Score 4+</div>
+        </div>
+
+        <p style="color: #666; margin-bottom: 1rem;">Livros com maior potencial de sucesso baseado em prêmios, país, gênero e capas.</p>
+
+        <div class="score-grid" id="scoreGrid"></div>
+      </div>
+    </div>
+
+    <!-- TAB 2: COMPARADOR -->
+    <div id="comparador" class="tab-content" style="display:none;">
+      <div class="card">
+        <h2>⚖️ Comparador de Editoras</h2>
+
+        <p style="color: #666; margin-bottom: 1rem;">Top 10 Editoras por Performance</p>
+
+        <div class="comparador">
+          <table>
+            <thead>
+              <tr>
+                <th>Editora</th>
+                <th>Total</th>
+                <th>Premiados</th>
+                <th>Taxa %</th>
+                <th>Score Médio</th>
+              </tr>
+            </thead>
+            <tbody id="comparadorBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: OPORTUNIDADES -->
+    <div id="oportunidades" class="tab-content" style="display:none;">
+      <div class="card">
+        <h2>🇧🇷 Oportunidades Brasil</h2>
+
+        <div class="stat-box">
+          <div class="numero" id="countOportunidades">0</div>
+          <div class="label">Livros não traduzidos com Score 3.5+</div>
+        </div>
+
+        <div class="score-grid" id="oportunidadesGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const data = [DATA_PLACEHOLDER];
+
+    // Mostrar tab
+    function mostrarTab(tabName) {
+      document.querySelectorAll('.tab-content').forEach(el => el.style.display = 'none');
+      document.getElementById(tabName).style.display = 'block';
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+
+    // Renderizar scores
+    function renderScores() {
+      const livrosFiltrados = data.filter(l => l.scoreOferta >= 4)
+        .sort((a, b) => b.scoreOferta - a.scoreOferta)
+        .slice(0, 12);
+
+      document.getElementById('countScore4').textContent = data.filter(l => l.scoreOferta >= 4).length;
+
+      document.getElementById('scoreGrid').innerHTML = livrosFiltrados.map(livro => `
+        <div class="score-item">
+          <div class="titulo">${livro.t}</div>
+          <div class="score">${livro.scoreOferta}/5</div>
+          <div class="autor">${livro.a?.join(', ') || 'Desconhecido'}</div>
+          <div class="motivo">
+            ${livro.pr ? '🎖️ ' + livro.pr + ' ' : ''}
+            ${livro.p !== '?' ? '🌍 ' + livro.p : ''}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Renderizar comparador
+    function renderComparador() {
+      const comparador = data[0]?.comparador || [];
+
+      document.getElementById('comparadorBody').innerHTML = comparador.map((e, i) => `
+        <tr>
+          <td><strong>${e.nome}</strong></td>
+          <td>${e.total}</td>
+          <td>${e.premiados}</td>
+          <td><span class="badge">${e.taxa}%</span></td>
+          <td>${e.mediaScore}/5</td>
+        </tr>
+      `).join('');
+    }
+
+    // Renderizar oportunidades
+    function renderOportunidades() {
+      const oportunidades = data
+        .filter(l => l.oportunidade && l.scoreOferta >= 3.5)
+        .sort((a, b) => b.scoreOferta - a.scoreOferta)
+        .slice(0, 12);
+
+      document.getElementById('countOportunidades').textContent = data.filter(l => l.oportunidade).length;
+
+      document.getElementById('oportunidadesGrid').innerHTML = oportunidades.map(livro => `
+        <div class="score-item">
+          <div class="titulo">${livro.t}</div>
+          <div class="score">${livro.scoreOferta}/5</div>
+          <div class="autor">${livro.a?.join(', ') || 'Desconhecido'}</div>
+          <div class="motivo">
+            Editora: ${livro.e} | País: ${livro.p}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Inicializar
+    renderScores();
+    renderComparador();
+    renderOportunidades();
+  </script>
+</body>
+</html>
