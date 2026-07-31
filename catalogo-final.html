@@ -517,6 +517,7 @@
 
       tbody.innerHTML = filtrados.map(livro => {
         const capaHTML = livro.c ? `<img src="${livro.c}" alt="Capa" class="capa-thumb">` : '—';
+        const sinopseTexto = livro.s ? livro.s.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim() : livro.r || 'Sem resenha disponível';
         return `
         <tr>
           <td style="text-align: center;">
@@ -531,7 +532,7 @@
           <td class="pais"><span class="badge">${livro.p}</span></td>
           <td class="idioma"><span class="badge">${livro.l.toUpperCase()}</span></td>
           <td class="paginas">${livro.pg || '—'}</td>
-          <td class="resenha" data-full="${livro.r || 'Sem resenha disponível'}">${livro.r ? livro.r.substring(0, 400) + (livro.r.length > 400 ? '...' : '') : '—'}</td>
+          <td class="resenha" data-full="${sinopseTexto}">${sinopseTexto.substring(0, 400) + (sinopseTexto.length > 400 ? '...' : '')}</td>
           <td class="tags">${livro.tg && livro.tg.length > 0 ? livro.tg.map(t => `<span class="tag">${t}</span>`).join('') : '—'}</td>
         </tr>
       `;
