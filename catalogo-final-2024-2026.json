@@ -6245,7 +6245,7 @@
       "anoPublicacao": 2025,
       "isbn13": "9786556928593",
       "isbn10": "6556928593",
-      "idioma": "ar",
+      "idioma": "pt",
       "paginas": 240,
       "encadernacao": null,
       "sinopse": null,
@@ -6260,8 +6260,8 @@
       ],
       "fonte": "api",
       "pais": {
-        "codigo": "UY",
-        "pais": "Uruguay"
+        "codigo": "BR",
+        "pais": "Brazil"
       },
       "tags": [
         "Autoficção",
